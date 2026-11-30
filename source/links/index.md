@@ -50,11 +50,19 @@ date: 1970-01-01 00:00:00
 
     .Valhalla a:hover div.card,
     a.demo:hover div.card {
-        box-shadow: 0 0 16px #6cf9;
+        box-shadow: 0 0 12px oklch(0.7 0.14 var(--primary-hue));
+    }
+
+    summary {
+        color: var(--btn-content-hover);
+        cursor: pointer;
     }
 </style>
 <details>
     <summary>LINKEXCG.DOC</summary>
+    <p>
+        <a href="mailto:zhaoym233@hotmail.com">若要添加友鏈，請傳E-Mail</a>
+    </p>
     <pre>name:      ZhaoymOvO
 signature: 愛、そして自由
 linktitle: ZhaoymOvO's Blog
@@ -82,6 +90,7 @@ link2site: https://zhaoymovo.github.io/</pre>
         </div>
     </a>
     <a href="https://seia.site/" title="茶话会の后花园">
+        <!-- QQ 1019116346 from TouhouMix 水³ & also in AnyHub -->
         <div class="card">
             <div class="name">百合園彌香</div>
             <div class="signature">茶话会，两笨蛋，崔尼蒂，完蛋了</div>
@@ -89,10 +98,19 @@ link2site: https://zhaoymovo.github.io/</pre>
         </div>
     </a>
     <a href="https://groundrled.rth1.xyz/index.html" title="GroundRLed Personal Archive">
+        <!-- QQ 2623516352 from Re:AnyHub by Huichen -->
         <div class="card">
             <div class="name">GroundRLed</div>
             <div class="signature">前卫 古典 技术 人文 艺术</div>
             <img src="https://q1.qlogo.cn/g?b=qq&nk=2623516352&s=640" alt="GroundRLed Personal Archive" class="avatar">
+        </div>
+    </a>
+    <a href="https://blog.neolnax.top/" title="NeolnaX's Blog">
+        <div class="card">
+            <div class="name">NeolnaX</div>
+            <div class="signature">一个普通人的日常分享博客</div>
+            <img src="https://blog.neolnax.top/_astro/avatar.BR1jwo-c_Z34zCU.avif" alt="NeolnaX's Blog" class="avatar"
+                style="object-fit: cover; object-position: top;">
         </div>
     </a>
     <!--  -->
