@@ -38,8 +38,14 @@ date: 1970-01-01 00:00:00
         margin: 8px 0;
     }
 
-    .Valhalla a:hover {
+    .Valhalla a:hover,
+    a.demo:hover {
         background-color: #0000;
+    }
+
+    a.demo div.card {
+        display: block;
+        margin: 0 auto;
     }
 
     .Valhalla a:hover div.card {
@@ -50,18 +56,24 @@ date: 1970-01-01 00:00:00
     <summary>LINKEXCG.DOC</summary>
     <pre>name:      ZhaoymOvO
 signature: 愛、そして自由
+linktitle: ZhaoymOvO's Blog
 avatar:    https://avatars.githubusercontent.com/u/109097598?v=4
 link2site: https://zhaoymovo.github.com/</pre>
+    <details>
+        <summary>EXAMPLE.HTM</summary>
+        <a href="https://zhaoymovo.github.com/" class="demo" title="ZhaoymOvO's Blog">
+            <div class="card">
+                <div class="name">ZhaoymOvO</div>
+                <div class="signature">愛、そして自由</div>
+                <img src="https://avatars.githubusercontent.com/u/109097598?v=4" alt="GitHub" class="avatar">
+            </div>
+        </a>
+    </details>
+    <hr>
 </details>
 <div class="Valhalla">
-    <a href="https://github.com/ZhaoymOvO">
-        <div class="card">
-            <div class="name">ZhaoymOvO</div>
-            <div class="signature">愛、そして自由</div>
-            <img src="https://avatars.githubusercontent.com/u/109097598?v=4" alt="GitHub" class="avatar">
-        </div>
-    </a>
     <a href="https://carolyn.sh" title="Carolyn's Place">
+        <!-- QQ 1704104673 from Re:AnyHub by Huichen -->
         <div class="card">
             <div class="name">Carolyn Sun</div>
             <div class="signature">Where Carolyn Lives</div>
