@@ -1,11 +1,11 @@
-title: null
+title: "ZhaoymOvO's Blog"
 subtitle: ''
 description: ''
 keywords: null
 author: ZhaoymOvO
 language: zh
 timezone: Asia/Taipei
-url: http://example.com
+url: https://zhaoymovo.github.io
 permalink: ':year/:month/:day/:title/'
 permalink_defaults: null
 pretty_urls:

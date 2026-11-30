@@ -12,9 +12,9 @@ date: 1970-01-01 00:00:00
     .card {
         display: inline-block;
         border-radius: 24px;
-        box-shadow: 0 0 4px #6cf9;
-        margin: 16px;
-        padding: 16px;
+        /* box-shadow: 0 0 4px #6cf9; */
+        margin: 16px 4px;
+        padding: 16px 0;
         width: 256px;
     }
 
@@ -48,7 +48,8 @@ date: 1970-01-01 00:00:00
         margin: 0 auto;
     }
 
-    .Valhalla a:hover div.card {
+    .Valhalla a:hover div.card,
+    a.demo:hover div.card {
         box-shadow: 0 0 16px #6cf9;
     }
 </style>
@@ -58,10 +59,10 @@ date: 1970-01-01 00:00:00
 signature: 愛、そして自由
 linktitle: ZhaoymOvO's Blog
 avatar:    https://avatars.githubusercontent.com/u/109097598?v=4
-link2site: https://zhaoymovo.github.com/</pre>
+link2site: https://zhaoymovo.github.io/</pre>
     <details>
         <summary>EXAMPLE.HTM</summary>
-        <a href="https://zhaoymovo.github.com/" class="demo" title="ZhaoymOvO's Blog">
+        <a href="https://zhaoymovo.github.io/" class="demo" title="ZhaoymOvO's Blog">
             <div class="card">
                 <div class="name">ZhaoymOvO</div>
                 <div class="signature">愛、そして自由</div>
@@ -69,8 +70,8 @@ link2site: https://zhaoymovo.github.com/</pre>
             </div>
         </a>
     </details>
-    <hr>
 </details>
+<hr>
 <div class="Valhalla">
     <a href="https://carolyn.sh" title="Carolyn's Place">
         <!-- QQ 1704104673 from Re:AnyHub by Huichen -->
@@ -83,8 +84,15 @@ link2site: https://zhaoymovo.github.com/</pre>
     <a href="https://seia.site/" title="茶话会の后花园">
         <div class="card">
             <div class="name">百合園彌香</div>
-            <div class="signature">茶话会里竟然有两个笨蛋，我看这崔尼蒂也算是完了呀。</div>
+            <div class="signature">茶话会，两笨蛋，崔尼蒂，完蛋了</div>
             <img src="https://seia.site/uploads/1791864760782-9d5fdf9ced73.jpg" alt="茶话会の后花园" class="avatar">
+        </div>
+    </a>
+    <a href="https://groundrled.rth1.xyz/index.html" title="GroundRLed Personal Archive">
+        <div class="card">
+            <div class="name">GroundRLed</div>
+            <div class="signature">前卫 古典 技术 人文 艺术</div>
+            <img src="https://q1.qlogo.cn/g?b=qq&nk=2623516352&s=640" alt="GroundRLed Personal Archive" class="avatar">
         </div>
     </a>
     <!--  -->
