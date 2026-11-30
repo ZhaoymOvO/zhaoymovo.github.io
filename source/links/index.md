@@ -80,6 +80,13 @@ link2site: https://zhaoymovo.github.com/</pre>
             <img src="https://carolyn.sh/img/avatar.png" alt="Carolyn's Place" class="avatar">
         </div>
     </a>
+    <a href="https://seia.site/" title="茶话会の后花园">
+        <div class="card">
+            <div class="name">百合園彌香</div>
+            <div class="signature">茶话会里竟然有两个笨蛋，我看这崔尼蒂也算是完了呀。</div>
+            <img src="https://seia.site/uploads/1791864760782-9d5fdf9ced73.jpg" alt="茶话会の后花园" class="avatar">
+        </div>
+    </a>
     <!--  -->
     <!-- <div class="card" id="mailset">
     <div class="name">mail_set</div>
