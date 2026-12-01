@@ -291,18 +291,20 @@ a {
   text-decoration: none;
 }
 @font-face {
-  font-family: 'MiSans TC';
+  font-family: 'MiSans';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("fonts/MisansTC-Regular.ttf") format('truetype');
+  src: url("fonts/MiSansTC-KanaCyr-400.woff2") format('woff2');
+  unicode-range: U+400-45F, U+462-463, U+46A-46B, U+472-475, U+490-493, U+497, U+49A-49D, U+4A2-4A3, U+4AE-4B3, U+4B6-4BB, U+4CA, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+3000-3003, U+3005-3017, U+301D-301E, U+3021-3029, U+303E, U+3041-3094, U+3099-309E, U+30A1-30FA, U+30FC-30FE, U+4F75, U+5118, U+5538, U+5E79, U+5F59, U+5FA9, U+FF1F;
 }
 @font-face {
-  font-family: 'MiSans TC';
+  font-family: 'MiSans';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("fonts/MisansTC-Semibold.ttf") format('truetype');
+  src: url("fonts/MiSansTC-KanaCyr-600.woff2") format('woff2');
+  unicode-range: U+400-45F, U+462-463, U+46A-46B, U+472-475, U+490-493, U+497, U+49A-49D, U+4A2-4A3, U+4AE-4B3, U+4B6-4BB, U+4CA, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+3000-3003, U+3005-3017, U+301D-301E, U+3021-3029, U+303E, U+3041-3094, U+3099-309E, U+30A1-30FA, U+30FC-30FE, U+4F75, U+5118, U+5538, U+5E79, U+5F59, U+5FA9, U+FF1F;
 }
 @font-face {
   font-family: 'NotoSerif CJK TC VF';
@@ -345,7 +347,7 @@ body,
   height: 100%;
 }
 body {
-  font: 16px "MiSans TC", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  font: 16px "MiSans", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   -webkit-text-size-adjust: 100%;
   background: var(--page-background);
   background-size: 240px;
@@ -1435,7 +1437,7 @@ a.article-title:active {
 .article-entry footer {
   font-size: 16px;
   margin: 1.6em 0;
-  font-family: "MiSans TC", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  font-family: "MiSans", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   text-align: right;
 }
 .article-entry footer cite:before {
@@ -2493,7 +2495,7 @@ a.article-title:active {
 .article-entry .gist .gist-file .gist-meta {
   color: #999;
   background: var(--dark-L20);
-  font: 0.85em "MiSans TC", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  font: 0.85em "MiSans", "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   text-shadow: 0 0;
   padding: 0;
   margin-top: 8px;
