@@ -5,47 +5,54 @@ date: 1970-01-01 00:00:00
 
 <style>
     .Valhalla {
-        text-align: center;
-        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .Valhalla a {
+        display: block;
     }
 
     .card {
-        display: inline-block;
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        align-items: center;
+        column-gap: 16px;
         border-radius: 24px;
         /* box-shadow: 0 0 4px #6cf9; */
-        margin: 16px 4px;
-        padding: 16px 0;
-        width: 256px;
-    }
-
-    .card .name {
-        text-align: center;
-        display: block;
-        font-size: xx-large;
+        /* height: 100%; */
+        padding: 20px 24px;
     }
 
     .card .avatar {
-        display: block;
-        width: 128px;
-        height: 128px;
+        width: 96px;
+        height: 96px;
         border-radius: 50%;
-        margin: 0 auto;
+        object-fit: cover;
     }
 
-    .card .signature {
-        display: block;
-        text-align: center;
-        margin: 8px 0;
+    .card .text {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        min-width: 0;
+    }
+
+    .card .name {
+        font-size: x-large;
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+    }
+
+    div.demo {
+        width: 360px;
+        margin: 0 auto;
     }
 
     .Valhalla a:hover,
     a.demo:hover {
         background-color: #0000;
-    }
-
-    a.demo div.card {
-        display: block;
-        margin: 0 auto;
     }
 
     .Valhalla a:hover div.card,
@@ -65,17 +72,21 @@ date: 1970-01-01 00:00:00
     <pre>name:      ZhaoymOvO
 signature: 愛、そして自由
 linktitle: ZhaoymOvO's Blog
-avatar:    https://avatars.githubusercontent.com/u/109097598?v=4
+avatar:    https://avatars.githubusercontent.com/u/109097598
 link2site: https://zhaoymovo.github.io/</pre>
     <details>
         <summary>EXAMPLE.HTM</summary>
-        <a href="https://zhaoymovo.github.io/" class="demo" title="ZhaoymOvO's Blog">
-            <div class="card">
-                <div class="name">ZhaoymOvO</div>
-                <div class="signature">愛、そして自由</div>
-                <img src="https://avatars.githubusercontent.com/u/109097598?v=4" alt="GitHub" class="avatar">
-            </div>
-        </a>
+        <div class="demo">
+            <a href="https://zhaoymovo.github.io/" class="demo" title="ZhaoymOvO's Blog">
+                <div class="card">
+                    <img src="https://avatars.githubusercontent.com/u/109097598" alt="GitHub" class="avatar">
+                    <div class="text">
+                        <div class="name">ZhaoymOvO</div>
+                        <div class="signature">愛、そして自由</div>
+                    </div>
+                </div>
+            </a>
+        </div>
     </details>
 </details>
 </p>
@@ -84,33 +95,42 @@ link2site: https://zhaoymovo.github.io/</pre>
     <a href="https://carolyn.sh" title="Carolyn's Place">
         <!-- QQ 1704104673 from Re:AnyHub by Huichen -->
         <div class="card">
-            <div class="name">Carolyn Sun</div>
-            <div class="signature">Where Carolyn Lives</div>
             <img src="https://carolyn.sh/img/avatar.png" alt="Carolyn's Place" class="avatar">
+            <div class="text">
+                <div class="name">Carolyn Sun</div>
+                <div class="signature">Where Carolyn Lives</div>
+            </div>
         </div>
     </a>
     <a href="https://seia.site/" title="茶话会の后花园">
         <!-- QQ 1019116346 from TouhouMix 水³ & also in AnyHub -->
         <div class="card">
-            <div class="name">百合園彌香</div>
-            <div class="signature">茶话会，两笨蛋，崔尼蒂，完蛋了</div>
             <img src="https://seia.site/uploads/1791864760782-9d5fdf9ced73.jpg" alt="茶话会の后花园" class="avatar">
+            <div class="text">
+                <div class="name">百合園彌香</div>
+                <div class="signature">茶话会里竟然有两个笨蛋，<br>我看这崔尼蒂也算是完了呀。</div>
+            </div>
         </div>
     </a>
     <a href="https://groundrled.rth1.xyz/index.html" title="GroundRLed Personal Archive">
         <!-- QQ 2623516352 from Re:AnyHub by Huichen -->
         <div class="card">
-            <div class="name">GroundRLed</div>
-            <div class="signature">前卫 古典 技术 人文 艺术</div>
             <img src="https://q1.qlogo.cn/g?b=qq&nk=2623516352&s=640" alt="GroundRLed Personal Archive" class="avatar">
+            <div class="text">
+                <div class="name">GroundRLed</div>
+                <div class="signature">陌生人你来时带着信物，<br>原来也和我一样是身如焰。</div>
+            </div>
         </div>
     </a>
     <a href="https://blog.neolnax.top/" title="NeolnaX's Blog">
+        <!-- QQ 1982498619 from Re:AnyHub by Huichen -->
         <div class="card">
-            <div class="name">NeolnaX</div>
-            <div class="signature">一个普通人的日常分享博客</div>
             <img src="https://blog.neolnax.top/_astro/avatar.BR1jwo-c_Z34zCU.avif" alt="NeolnaX's Blog" class="avatar"
                 style="object-fit: cover; object-position: top;">
+            <div class="text">
+                <div class="name">NeolnaX</div>
+                <div class="signature">一个普通人的日常分享博客</div>
+            </div>
         </div>
     </a>
     <!--  -->
