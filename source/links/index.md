@@ -50,7 +50,7 @@ date: 1970-01-01 00:00:00
 
     .Valhalla a:hover div.card,
     a.demo:hover div.card {
-        box-shadow: 0 0 12px oklch(0.7 0.14 var(--primary-hue));
+        box-shadow: 0 0 12px oklch(0.7 0.14 var(--primary-hue) / .5);
     }
 
     summary {
@@ -58,11 +58,10 @@ date: 1970-01-01 00:00:00
         cursor: pointer;
     }
 </style>
+<p>
+    若要添加友鏈，請 <a href="mailto:zhaoym233@hotmail.com">傳 E-Mail</a>；字段請展開下方 <code>&lt;summary&gt;</code> tag查看
 <details>
     <summary>LINKEXCG.DOC</summary>
-    <p>
-        <a href="mailto:zhaoym233@hotmail.com">若要添加友鏈，請傳E-Mail</a>
-    </p>
     <pre>name:      ZhaoymOvO
 signature: 愛、そして自由
 linktitle: ZhaoymOvO's Blog
@@ -79,6 +78,7 @@ link2site: https://zhaoymovo.github.io/</pre>
         </a>
     </details>
 </details>
+</p>
 <hr>
 <div class="Valhalla">
     <a href="https://carolyn.sh" title="Carolyn's Place">

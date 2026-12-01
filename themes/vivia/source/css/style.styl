@@ -129,7 +129,9 @@ body
   #content-body
     grid-column: 2
     grid-row: 2
-    overflow: auto
+    // overflow: auto clips the box-shadow of the cards inside (it cuts the
+    // glow at the content edge), so it is disabled on purpose.
+    // overflow: auto
   #footer-wrapper
     grid-row: 3
     grid-column-start: 1
@@ -174,12 +176,37 @@ body
   position: relative
 
 // shadow
-#nav
+// NOTE: #nav is intentionally excluded. A non-none filter makes the element a
+// containing block for fixed-position descendants, which would anchor the
+// fixed navbar to #nav instead of the viewport. The shadow now lives on navbar.
 #sidebar-wrapper
 #content-body
 #footer-wrapper
 #back-to-top-btn
   filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.01))    // Don't apply this to the parents of the back-to-top buttons
+
+// Card elevation: a soft halo tinted with the theme hue
+// NOTE: .article-main is deliberately absent. It is nested inside .article-inner
+// (which is overflow: hidden) and is pulled 16px to the right, so its shadow gets
+// clipped by the parent. The visible card edge is .article-inner, so the shadow
+// belongs there. #nav-dropdown only glows while expanded, otherwise the zero-height
+// collapsed box would leave a thin light leak under the navbar.
+@css {
+  #navbar,
+  .info-card,
+  .widget,
+  .article-inner,
+  #footer,
+  .archive-main-card,
+  nav#article-nav > a.article-nav-btn.left,
+  nav#article-nav > a.article-nav-btn.right,
+  #back-to-top-btn {
+    box-shadow: 0 0 8px oklch(0.7 0.14 var(--primary-hue) / 0.5);
+  }
+  #nav-dropdown:not(.hidden) {
+    box-shadow: 0 4px 8px oklch(0.7 0.14 var(--primary-hue) / 0.5);
+  }
+}
 
 .img-dim
   width: 100%

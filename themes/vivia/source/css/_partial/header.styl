@@ -1,5 +1,8 @@
 :root
   #nav
+    // Empty in-flow spacer that keeps the pinned navbar from covering content.
+    // It must never carry a filter/transform, or it becomes the containing
+    // block of the fixed navbar and stops it from staying on screen.
     height: 72px
     z-index: 10
     @media mq-mobile
@@ -14,7 +17,6 @@
     &[hasBanner="true"]
       #nav
         height: calc(40vh - 72px)
-        filter: drop-shadow(0px 4px 4px rgba(0,0,0,0.04))
         &.is_home
           height: calc(60vh - 72px)
       #banner
@@ -24,7 +26,6 @@
       @media mq-normal          // duplicated code because @extend doesn't work inside @media
         #nav
           height: calc(40vh - 72px)
-          filter: drop-shadow(0px 4px 4px rgba(0,0,0,0.04))
           &.is_home
             height: calc(60vh - 72px)
         #banner
@@ -61,10 +62,18 @@ navbar
   display: flex
   justify-content: space-between
   align-items: center
-  position: sticky
-  margin: 0 auto
-  border-radius: 0 0 card-radius card-radius
+  // Always-visible header: pinned to the viewport instead of scrolling away
+  position: fixed
   top: 0
+  left: 0
+  right: 0
+  max-width: page-width
+  margin: 0 auto
+  z-index: 100
+  // Moved from #nav (see style.styl): filter on an ancestor would trap this
+  // fixed element and break the pinning
+  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.01))
+  border-radius: 0 0 card-radius card-radius
 
 #title-nav
   margin-left: 16px
@@ -155,7 +164,15 @@ $nav-link
     display: none
 
 #nav-dropdown
-  margin-top: - card-radius
+  // Navbar is fixed, so the dropdown has to leave the flow too and be pinned
+  // right under it (72px navbar height - card-radius overlap)
+  position: fixed
+  top: 72px - card-radius
+  left: 0
+  right: 0
+  max-width: page-width
+  margin: 0 auto
+  z-index: 99
   background: var(--nav-dropdown-bg)
   transition: background trans-style, height trans-style
   border-radius: 0 0 card-radius card-radius

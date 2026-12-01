@@ -18,13 +18,17 @@
     border: none
     position: fixed
     bottom: 240px
+    // Anchor to the viewport edge instead of relying on the static position
+    // plus a translate offset, which pushed the button off-screen on viewports
+    // narrower than ~1360px (body has overflow-x: hidden)
+    // right: 16px
+    transform: translate(80px)
     opacity: 1
     transition: background trans-style, opacity trans-style, transform trans-style
     cursor: pointer
-    transform: translate(80px)
     i
         font-size: 24px
     &.hide
-        transform: translate(80px) scale(0.9)
+        transform: scale(0.9)
         opacity: 0
         pointer-events: none

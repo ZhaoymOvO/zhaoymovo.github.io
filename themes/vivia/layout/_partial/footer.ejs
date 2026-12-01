@@ -6,8 +6,7 @@
     <% if (theme.copyright){ %>
       <%- render(theme.copyright, 'pug'); %>
     <% } %>
-    &copy; <%= date(new Date(), 'YYYY') %> <%= theme.author || config.author || config.title %><br>
+    &copy; <%= date(new Date(), 'YYYY') %> <%= theme.author || config.author || config.title %> · <a href="<%- url_for('/about/') %>#copyright">Copyright Info</a><br>
     <%= __('powered_by') %> <a href="https://hexo.io/" target="_blank">Hexo</a> & Theme <a href="https://github.com/saicaca/hexo-theme-vivia">Vivia</a><br>
-    <!-- <small style="font-size: smaller;">This Vivia theme comes with my own modification, the modified version release under <a href='https://www.mozilla.org/en-US/MPL/2.0/'>MPL 2.0</a>.</small> -->
   </div>
 </footer>
