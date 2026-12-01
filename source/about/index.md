@@ -23,6 +23,22 @@ date: 1970-01-01 00:00:00
 故在這裡寫自我介紹是否屬於自找沒趣？
 
 但好像又不是這樣。  
+如果你真的很好奇我是怎樣的一個人的話，行吧。
+
+既然已經是 GitHub Page 了，那麼大概看看我用的什麼技術棧開發，用的什麼許可證，就應該知道我大致上是個什麼人了。  
+如果你不知道的話，我現在告訴你：  
+我一般用 Mozilla Public License 2.0 許可證，一般用 Python / Dart (Flutter) 開發，並且厭惡 RIIR 和 100% AI Project。
+厭惡這二者的理由分別是「在內存安全性沒那麼重要的場景使用 Rust 就是自找沒趣」和「你至少應該知道 AI 給你寫了什麼東西」。
+
+不過說實在的，我不是很喜歡寫程式碼。  
+我確實很喜歡折騰計算機，不過我個人的喜好還是更偏向 ops 領域的 (參見文章：[Vibe Coding, IT Ops 與 AGI](/2026/09/30/Is-Vibe-Coding-all-we-need/))。  
+那麼我在講一講我在 ops 領域的喜好吧。  
+喜歡 PostgreSQL，喜歡 Alma Linux，認可 SLE 和 RHEL，喜歡 firewalld，systemd 和 NetworkManager  
+如果要講的偏個人使用一點的話，喜歡 KDE Plasma，不認可 Freedesktop 和 Wayland，厭惡 GNOME 和 GTK。
+
+如果你真的想知道我是怎樣的一個人的話，看了上面這兩段應該可以讀出來我大概是什麼人了吧。
+
+至於個人履歷，我大概是不打算講的。
 
 <hr>
 <p class="copyrightSection">
