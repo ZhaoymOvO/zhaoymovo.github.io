@@ -64,6 +64,30 @@ date: 1970-01-01 00:00:00
         color: var(--btn-content-hover);
         cursor: pointer;
     }
+
+    @media screen and (max-width: 768px) {
+        .Valhalla {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .card {
+            column-gap: 12px;
+            padding: 16px 18px;
+        }
+
+        .card .avatar {
+            width: 72px;
+            height: 72px;
+        }
+
+        .card .name {
+            font-size: large;
+        }
+
+        div.demo {
+            width: 100%;
+        }
+    }
 </style>
 <p>
     若要添加友鏈，請 <a href="mailto:zhaoym233@hotmail.com">傳 E-Mail</a>；字段請展開下方 <code>&lt;summary&gt;</code> tag查看

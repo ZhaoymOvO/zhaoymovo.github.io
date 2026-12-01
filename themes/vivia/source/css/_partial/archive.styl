@@ -109,6 +109,14 @@ width-title = 100% - width-date - width-line - width-tags
 
 .archive-main-card
   @extend $card
+  // Breakpoint-free full-bleed: #content-body sits in an "auto" grid track, so
+  // its width is driven by content. width:100% alone would let long, nowrap
+  // titles widen that track and inflate the whole page; max-width:100vw caps the
+  // card's contribution at the viewport so the track can never exceed the screen.
+  // Narrow screens (phone / tablet / small desktop window) get an edge-to-edge
+  // card, wide screens keep the normal column width.
+  width: 100%
+  max-width: 100vw
   padding-top: 32px
   padding-bottom: 32px
   .archive-top

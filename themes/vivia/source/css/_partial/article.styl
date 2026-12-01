@@ -14,6 +14,10 @@
   background: var(--card-background)
   transition: background trans-style
   width: 100%
+  // .article-inner is a flex container; without min-width: 0 the flex item
+  // refuses to shrink below its min-content width (long code lines), which
+  // stretches the whole page on narrow screens.
+  min-width: 0
   margin-right: -16px
   padding-bottom: 16px
 
@@ -190,6 +194,31 @@
     width: 100%
     border-collapse: collapse
     border-spacing: 0
+  // Wide tables scroll inside their own wrapper (see js/table-scroll.js)
+  // instead of stretching the layout. The table keeps its preferred width so
+  // columns stay readable instead of being squeezed into single characters,
+  // while min-width: 100% still lets narrow tables fill the article column.
+  .table-scroll
+    overflow: auto
+    margin: 1.2em 0
+    table
+      margin: 0
+    // Columns only carry vertical padding, so once the table is sized by its
+    // content the neighbouring cells would touch. Give them a gutter instead.
+    td
+      padding: 10px 24px 10px 0
+    th
+      padding-right: 24px
+    td:last-child
+    th:last-child
+      padding-right: 0
+    // Below desktop width the article column is too narrow to lay the table
+    // out legibly: keep the preferred width and scroll, instead of squeezing
+    // cells until CJK text breaks one character per line.
+    @media (max-width: 1023px)
+      table
+        width: max-content
+        min-width: 100%
   th
     font-weight: bold
     border-bottom: 3px solid color-border

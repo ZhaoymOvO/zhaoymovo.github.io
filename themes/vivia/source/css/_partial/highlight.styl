@@ -154,3 +154,55 @@ pre
   .keyword
   .javascript .function
     color: highlight-purple
+
+// Copy button. It is a sibling of the code block inside .code-block, because
+// the block scrolls horizontally and an absolutely positioned button nested in
+// it would scroll away with the code.
+.code-block
+  position: relative
+
+.code-copy-btn
+  position: absolute
+  top: 8px
+  right: 8px
+  z-index: 2
+  width: 28px
+  height: 28px
+  padding: 0
+  border: none
+  border-radius: 6px
+  // Code blocks keep a dark surface in both themes, so the button uses a
+  // theme-independent light-on-dark palette.
+  background: rgba(white, 0.08)
+  color: rgba(white, 0.7)
+  font-size: 13px
+  line-height: 1
+  cursor: pointer
+  display: flex
+  align-items: center
+  justify-content: center
+  opacity: 0
+  transition: opacity trans-style, background trans-style, color trans-style
+  &:hover
+    background: rgba(white, 0.16)
+    color: rgba(white, 0.9)
+  &:active
+    background: rgba(white, 0.24)
+  &:focus-visible
+    opacity: 1
+    outline: 2px solid var(--primary)
+    outline-offset: 2px
+  &.copied
+    opacity: 1
+    color: var(--primary)
+  i
+    pointer-events: none
+
+.code-block:hover .code-copy-btn,
+.code-block:focus-within .code-copy-btn
+  opacity: 1
+
+// Touch devices never hover, so the button stays visible there.
+@media (hover: none)
+  .code-copy-btn
+    opacity: 1
