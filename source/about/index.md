@@ -4,8 +4,8 @@ date: 1970-01-01 00:00:00
 ---
 <style>
     .license {
-        height: 12px;
-        width: 12px;
+        height: 18px;
+        width: 18px;
         display: inline !important;
         margin: 0 !important;
     }
@@ -42,39 +42,38 @@ date: 1970-01-01 00:00:00
 
 至於個人履歷，我大概是不打算講的。
 
-<hr>
-<p class="copyrightSection" id="copyright">
-    <ruby style="ruby-align: center; ruby-position: under;">
-        站內內容默認以
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/"
-            title="Creative Commons Attribution-ShareAlike 4.0 International">
-            CC BY-SA 4.0
-            <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" class="license cc">
-            <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" class="license by">
-            <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" class="license sa">
-        </a>
-        發表
-        <rt>（不包含 <a href="/links/">Links</a> 頁面的 bio 等其他站外引用文本）</rt>
+<hr id="copyright">
+
+<h3 align="center">著作權訊息</h3>
+<p class="copyrightSection">
+    本站原創內容除另有聲明外均採用<br>
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+        title="Creative Commons Attribution-ShareAlike 4.0 International"
+        style="font-size: x-large">
+        CC BY-SA 4.0
+        <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" class="license cc">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" class="license by">
+        <img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" class="license sa">
+    </a><br>
+    <span style="font-size: x-small;">不包含第三方引用內容、外部連結內容及另有授權聲明的素材</span><br>
+    <br>本站使用以下字形<br>
+    <ruby style="ruby-align: center; ruby-position: under;"><a href="https://hyperos.mi.com/font/zh/">MiSans</a>
+        <rt><a href="https://hyperos.mi.com/font-download/MiSans%E5%AD%97%E4%BD%93%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE.pdf">MiSans 字體知識產權許可協議</a></rt>
     </ruby><br>
-    <br>本站使用了以下字形<br>
-    <ruby style="ruby-align: center;"><a href="https://hyperos.mi.com/font/zh/">MiSans</a>
-        <rt>免費商用，允許嵌入，但需聲明使用</rt>
-    </ruby><br>
-    <ruby style="ruby-align: center;"><a href="https://www.programmingfonts.org/#cascadia-code">CaskaydiaCove Nerd
+    <ruby style="ruby-align: center; ruby-position: under;"><a href="https://www.programmingfonts.org/#cascadia-code">CaskaydiaCove Nerd
             Font</a>
-        <rt>SIL Open Font License 1.1</rt>
+        <rt><a href="https://openfontlicense.org/">SIL Open Font License 1.1</a></rt>
     </ruby><br>
-    <ruby style="ruby-align: center;"><a
+    <ruby style="ruby-align: center; ruby-position: under;"><a
             href="https://fonts.google.com/noto/specimen/Noto+Serif+TC?preview.script=Hant">Noto Serif TC</a>
-        <rt>SIL Open Font License 1.1</rt>
+        <rt><a href="https://openfontlicense.org/">SIL Open Font License 1.1</a></rt>
     </ruby><br>
-    <br>本站使用的 Vivia 主題有經過我的客製化<br>
-    <a href="https://github.com/saicaca/hexo-theme-vivia" title="Hexo Theme Vivia">原主題</a> 使用 <a
+    <br>本站使用的 Vivia 主題經過客製化<br>
+    <a href="https://github.com/saicaca/hexo-theme-vivia" title="Hexo Theme Vivia">原始主題</a> 使用 <a
         href="https://raw.githubusercontent.com/saicaca/hexo-theme-vivia/refs/heads/main/LICENSE">MIT License</a>
     授權<br>
-    客製化改動過後的檔案使用 <a href="https://raw.githubusercontent.com/ZhaoymOvO/zhaoymovo.github.io/refs/heads/master/LICENSE">MPL
+    客製化修改的檔案依 <a href="https://raw.githubusercontent.com/ZhaoymOvO/zhaoymovo.github.io/refs/heads/master/LICENSE">MPL
         2.0</a> 授權<br>
-    客製化後的主題不做單獨發表<br>
-    修改後的原始碼公開於 <a href="https://github.com/ZhaoymOvO/zhaoymovo.github.io"
-        title="GitHub ZhaoymOvO/zhaoymovo.github.io">GitHub Page 倉庫</a>
+    客製化主題不作為獨立專案發表<br>
+    客製化修改後的原始碼隨本站構建檔一併公開於<a href="https://github.com/ZhaoymOvO/zhaoymovo.github.io">此</a><br>
 </p>
