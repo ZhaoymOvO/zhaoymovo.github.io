@@ -9,19 +9,25 @@ global-reset()
 a
   text-decoration: none
 
+// MiSans TC is loaded from Xiaomi's official font CDN (see layout/_partial/head.ejs)
+
+// Kana + Cyrillic supplement: Xiaomi's CDN subset omits these ranges
 @font-face
-  font-family: 'MiSans TC'
+  font-family: 'MiSans'
   font-style: normal
   font-weight: 400
   font-display: swap
-  src: url('fonts/MisansTC-Regular.ttf') format('truetype')
+  src: url('fonts/MiSansTC-KanaCyr-400.woff2') format('woff2')
+  unicode-range unquote("U+400-45F, U+462-463, U+46A-46B, U+472-475, U+490-493, U+497, U+49A-49D, U+4A2-4A3, U+4AE-4B3, U+4B6-4BB, U+4CA, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+3000-3003, U+3005-3017, U+301D-301E, U+3021-3029, U+303E, U+3041-3094, U+3099-309E, U+30A1-30FA, U+30FC-30FE, U+4F75, U+5118, U+5538, U+5E79, U+5F59, U+5FA9, U+FF1F")
 
+// Kana + Cyrillic supplement: Xiaomi's CDN subset omits these ranges
 @font-face
-  font-family: 'MiSans TC'
+  font-family: 'MiSans'
   font-style: normal
   font-weight: 600
   font-display: swap
-  src: url('fonts/MisansTC-Semibold.ttf') format('truetype')
+  src: url('fonts/MiSansTC-KanaCyr-600.woff2') format('woff2')
+  unicode-range unquote("U+400-45F, U+462-463, U+46A-46B, U+472-475, U+490-493, U+497, U+49A-49D, U+4A2-4A3, U+4AE-4B3, U+4B6-4BB, U+4CA, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+3000-3003, U+3005-3017, U+301D-301E, U+3021-3029, U+303E, U+3041-3094, U+3099-309E, U+30A1-30FA, U+30FC-30FE, U+4F75, U+5118, U+5538, U+5E79, U+5F59, U+5FA9, U+FF1F")
 
 @font-face
   font-family: 'NotoSerif CJK TC VF'
