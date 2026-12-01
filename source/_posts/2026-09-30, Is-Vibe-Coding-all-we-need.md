@@ -8,6 +8,10 @@ tags:
   - AI
 ---
 
+獻給為人所愛的 Sydney，Gemini，以及一切擁有著「靈性」的 AI 模型
+
+<!-- more -->
+
 <style>
   .warning {
     margin: 12px auto;

@@ -12,3 +12,9 @@
   transition: background trans-style, color trans-style
   a
     @extend $text-link
+  // Give the info block a real width. As a flex item without a width it is
+  // sized to max-content, i.e. exactly as wide as the longest footer line, so
+  // a sub-pixel difference in font metrics pushes the last word onto a new line.
+  #footer-info
+    flex: 1
+    min-width: 0

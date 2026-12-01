@@ -8,8 +8,11 @@ tags:
   - GUI
   - Desktop
 ---
+
 我曾經多次在公開場合拒絕使用Wayland
 and that's why: ***Y***
+
+<!-- more -->
 
 ---
 
@@ -38,4 +41,4 @@ Wayland的do one thing and do it well的設計理念，增加了桌面體驗的�
 是，現在的大家已經在爲了Wayland的體驗在整合下游的protocol了
 但是對於一個大家滿腦子都是自己代碼寫爽，出一個整合度比較高的systemd都能被炎上的社區，這種融合很顯然是道阻且長的（且不知道會不會被Wayland自己背刺）
 
-_X.org沒有未來，而Wayland只有未來_
+*X.org沒有未來，而Wayland只有未來*
