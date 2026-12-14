@@ -149,7 +149,7 @@ link2site: https://zhaoymovo.github.io/</pre>
     <a href="https://blog.neolnax.top/" title="NeolnaX's Blog">
         <!-- QQ 1982498619 from Re:AnyHub by Huichen -->
         <div class="card">
-            <img src="https://blog.neolnax.top/_astro/avatar.BR1jwo-c_Z34zCU.avif" alt="NeolnaX's Blog" class="avatar"
+            <img src="https://blog.neolnax.top/cdn/uploads/1796157991365-dz32uxtf7m.png" alt="NeolnaX's Blog" class="avatar"
                 style="object-fit: cover; object-position: top;">
             <div class="text">
                 <div class="name">NeolnaX</div>

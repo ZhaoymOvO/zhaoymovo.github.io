@@ -11,7 +11,7 @@ date: 1970-01-01 00:00:00
     }
 
     .copyrightSection {
-        font-size: small;
+        /* font-size: small; */
         text-align: center;
         color: #888;
     }
@@ -38,11 +38,11 @@ date: 1970-01-01 00:00:00
 喜歡 PostgreSQL，喜歡 Alma Linux，認可 SLE 和 RHEL，喜歡 firewalld，systemd 和 NetworkManager。  
 如果要講的偏個人使用一點的話，喜歡 KDE Plasma，不認可 Freedesktop 和 Wayland，厭惡 GNOME 和 GTK。
 
-如果你真的想知道我是怎樣的一個人的話，看了上面這兩段應該可以讀出來我大概是什麼人了吧。
+如果你真的想知道我是怎樣的一個人的話，看了上面這兩段應該可以讀出來我大概是什麼人了吧。<span id="copyright"></span>
 
 至於個人履歷，我大概是不打算講的。
 
-<hr id="copyright">
+<hr>
 
 <h3 align="center">著作權訊息</h3>
 <p class="copyrightSection">
