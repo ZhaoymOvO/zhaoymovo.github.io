@@ -159,7 +159,7 @@ GNOME 隨便一個大版本更新，你的插件就全部不再可用
 不光是 GNOME 本身大刀闊斧的砍，GTK 也是大刀闊斧的砍  
 上面就講過 GTK 跨版本更新一堆 breaking change，對於這點最具有說服力的是 LXDE 創始人的講座
 
-<img src="/image/2026-12-15/lxde.bmp" style="height: 350px;">
+<img src="/image/2026-12-15/lxde.bmp" style="max-height: 350px;">
 
 之後的事情大家也知道，LXDE 遷移到了 Qt，選擇不陪 GTK 玩  
 還有像 InkScape 這樣的為了 port 到 GTK 4 還要花錢請人專門來幹的項目
@@ -168,12 +168,12 @@ GNOME 隨便一個大版本更新，你的插件就全部不再可用
 但是 GNOME 也就罷了，Wayland 和 GTK 並不光是 RHEL 的大客戶在用的，依然有大量的社區項目使用著 Wayland 和 GTK  
 RHEL 無疑是在用自己的大客戶的需求強姦整個 Linux 社區
 
-<img src="/image/2026-12-15/gnome.png" style="height: 350px;">
+<img src="/image/2026-12-15/gnome.png" style="max-height: 350px;">
 <span style="text-align: center; font-size: smaller; display: block; color: gray;">みんなのための独立したコンピューティングプラットフォーム？RHELのためだけに作れたデスクトップ環境！</span>
 
 <p></p>
 
-<img src="/image/2026-12-15/stopthemingmy.app.png" style="height: 350px;">
+<img src="/image/2026-12-15/stopthemingmy.app.png" style="max-height: 350px;">
 <span style="text-align: center; font-size: smaller; display: block; color: gray;">
     給 GNOME 傳公開信乞求 GNOME 不要給用戶 theming my app 的權力<br>
     順帶一提這個 Stop Theming My App 的署名名單裡主要都是 GNOME 基金會參與者、GNOME 社區貢獻者呢<br>
